@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Grocery datasets
+data/raw/
+data/processed/
+
+.env
+
+# Jupyter temp files
+.ipynb_checkpoints
